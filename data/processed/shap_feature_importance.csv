@@ -1,0 +1,16 @@
+Feature,Mean_SHAP_Importance
+unusual_login,0.045342440506328956
+behavioral_risk_indicator,0.041014599999999964
+auth_intensity,0.04054599999999996
+preauth_failures,0.03977919999999997
+high_auth_activity,0.03688079999999981
+service_ticket_requests,0.034578799999999875
+tgt_requests,0.03429800414012727
+large_data_transfer,0.032035089156626444
+data_transfer_mb,0.023611600000000052
+high_ticket_activity,0.00853453152866248
+high_failure_activity,0.001992400000000017
+event_type,0.0
+login_hour,0.0
+ticket_ratio,0.0
+failure_rate,0.0
